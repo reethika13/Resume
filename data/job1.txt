@@ -1,0 +1,13 @@
+lected Intern's Day-to-day Responsibilities Include
+
+ Build AI agents for marketing, supply chain, and customer support use cases
+ Automate internal processes using AI-driven agents
+ Develop scalable and deployable AI agent solutions
+ Host AI agents on cloud platforms and build UI interfaces
+ Integrate AI agents with databases and third-party APIs
+
+About Company: The Affordable Organic Store is India's trusted online destination for high-quality, pocket-friendly organic gardening supplies and sustainable living essentials. From organic seeds, plants, and fertilizers to eco-friendly gardening tools and accessories, we help people grow their healthy food at home with ease and joy. We believe everyone should have access to affordable, chemical-free gardening solutions. Our mission is to empower urban gardeners, plant lovers, and sustainable living enthusiasts to create greener homes and a healthier planet, one small garden at a time. Join us to be part of a passionate team making organic living accessible and affordable for all!
+
+
+Desired Skills and Experience
+Python, SQL, Creative Thinking, Generative AI Tools

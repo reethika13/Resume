@@ -1,0 +1,50 @@
+Gudapati Reethika Prapurna
+AI ML & Software Engineer
+ +91-9705580325 # gudapatireethikaprapurna.com ï linkedin.com/in/reethikaprapurna § github.com/reethika
+Summary
+Computer Science undergraduate with strong fundamentals in data structures, algorithms, and object-oriented
+programming. Hands-on experience developing Python-based machine learning models and building scalable
+applications using SQL, Git, and modern development tools.
+Skills
+Programming Languages: Python (Advanced), C++ (Intermediate), Java (Foundational)
+Data Structures & Algorithms: Arrays, Strings, Linked Lists, Stacks, Queues, Trees, Binary Search Trees,
+Hashing, Sorting & Searching, Recursion, Time & Space Complexity
+Machine Learning & AI: Data preprocessing, EDA, feature engineering, basic model evaluation
+Experience
+UI/UX and Web Development Intern (Figma) May 2025 – June 2025
+CODTECH IT SOLUTIONS PVT. LTD (Remote) Online Internship
+– Designed responsive user interfaces and application workflows using Figma.
+– Created wireframes, prototypes, and UI components aligned with modern web design principles.
+– Collaborated remotely to translate design concepts into development-ready assets (Offer Letter).
+Machine Learning Intern May 2025 – Nov 2025
+Unified Mentor Pvt. Ltd. (Remote) Online Internship
+– Worked on machine learning concepts including data preprocessing, feature engineering, and model training.
+– Implemented supervised learning algorithms using Python and Scikit-learn.
+– Analyzed datasets to improve model performance and interpret results (Offer Letter).
+Projects
+AI-Powered Resume and Job Matcher | Python, NLP, Scikit-learn Jan 2025 – Feb 2025
+– Built an AI system to match resumes with job descriptions using NLP and ML techniques.
+– Applied TF-IDF vectorization and cosine similarity to score resume–job relevance.
+– Designed a modular pipeline for resume parsing, skill extraction, and job ranking.
+College Event Management System | Python, Firebase, Web Development Nov 2025 – Dec 2025
+– Developed a web system to manage college events, registrations, and participants in real time.
+– Implemented authentication and role-based access for students and organizers.
+– Integrated Firebase Realtime Database for live updates and registrations.
+Smart Expense Tracker | Python, Pandas Sep 2025 – Oct 2025
+– Built an application to record, categorize, and analyze daily expenses.
+– Used Pandas to generate monthly and category-wise spending summaries.
+– Implemented automated expense categorization and trend analysis.
+Awards & Certifications
+• Oracle Data Platform 2025 Certified Foundations Associate: Validated understanding of data platforms, analytics
+pipelines, and data management fundamentals. Credential
+• Oracle Cloud Infrastructure 2025 Certified Foundations Associate: Certified in core cloud computing concepts
+including OCI services, security, networking, and architecture. Credential
+• Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate: Validated knowledge of AI fundamentals,
+machine learning basics, and enterprise AI use cases. Credential
+Education
+Bachelor of Technology in Computer Science and Engineering 2023 – Present
+Jawaharlal Nehru Technological University Hyderabad, Kukatpally CGPA: 8.6 / 10
+Intermediate (Class XII) 2021 – 2023
+Sri Chaitanya Junior College CGPA: 8.6 / 10
+Secondary School Certificate (Class X) 2021
+Sai English High School CGPA: 10 / 10

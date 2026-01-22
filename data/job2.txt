@@ -1,0 +1,11 @@
+Selected Intern's Day-to-day Responsibilities Include
+
+ Work in my artificial intelligence and metaverse company in the AI team.
+ Work on automating the APIs of Blender 3D software with Python.
+ Work extensively with Python coding.
+
+About Company: PlanetMeta is a metaverse company that offers a metaverse world for various purposes, including education, corporate employee engagement, metaverse games, metaverse e-commerce, and metaverse virtual world and real estate.
+
+
+Desired Skills and Experience
+Python, Machine Learning, Neural Networks, Natural Language Processing (NLP), Deep Learning, Artificial intelligence
